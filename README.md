@@ -296,22 +296,56 @@ An intelligent nature-engagement platform developed for the Bombay Natural Histo
 
 # 🎮 THE DEVELOPER ARCADE
 
-### 👾 PAC-MAN
+---
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/output/pacman-contribution-graph-dark.svg">
-<img src="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/output/pacman-contribution-graph.svg" width="100%" alt="Pacman contribution game"/>
-</picture>
+<h2 align="center">👾 THE DEVELOPER ARCADE</h2>
 
-### 🧱 BREAKOUT
+<p align="center">
+  <i>My contributions are not just commits. They're XP! 🎮</i>
+</p>
 
-<img src="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/output/breakout-contribution-graph.svg" width="100%" alt="Breakout contribution game"/>
+<h3 align="center">🟡 PAC-MAN</h3>
 
-### 🐍 SNAKE
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/arcade/pacman-contribution-graph-dark.svg">
+    <img
+      src="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/arcade/pacman-contribution-graph.svg"
+      width="100%"
+      alt="Pacman contribution game">
+  </picture>
+</p>
 
-<img src="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/output/github-contribution-grid-snake.svg" width="100%" alt="Snake contribution animation"/>
+<h3 align="center">🧱 BREAKOUT</h3>
 
-</div>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/arcade/breakout-contribution-graph-dark.svg">
+    <img
+      src="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/arcade/breakout-contribution-graph.svg"
+      width="100%"
+      alt="Breakout contribution game">
+  </picture>
+</p>
+
+<h3 align="center">🐍 SNAKE</h3>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/swaroop-chintha/swaroop-chintha/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="Snake contribution animation">
+</p>
+
+<p align="center">
+  <b>LEVEL UP • COMMIT • REPEAT</b>
+</p>
+
+---
 
 ---
 
